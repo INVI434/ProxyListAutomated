@@ -1,0 +1,21 @@
+[
+  {
+    "proxy": {
+      "address": "216.9.225.61",
+      "port": 1080,
+      "type": "SOCKS5",
+      "username": null,
+      "password": null,
+      "preferNativeImplementation": false,
+      "resolveHostName": false,
+      "connectMethodPreferred": false,
+      "response_time": 9.153956413269043
+    },
+    "rangeRequestsSupported": true,
+    "filter": null,
+    "pac": false,
+    "reconnectSupported": false,
+    "enabled": true,
+    "response_time": 9.153956413269043
+  }
+]
