@@ -19,7 +19,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install aiohttp requests
+        run: pip install aiohttp requests httpx
 
       - name: Run proxy scraper
         run: python proxy_automation.py --proxy-type all
