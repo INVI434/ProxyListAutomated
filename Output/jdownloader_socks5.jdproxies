@@ -1,21 +1,40 @@
 [
   {
     "proxy": {
-      "address": "216.9.225.61",
-      "port": 1080,
+      "address": "116.202.108.111",
+      "port": 3128,
       "type": "SOCKS5",
       "username": null,
       "password": null,
       "preferNativeImplementation": false,
       "resolveHostName": false,
       "connectMethodPreferred": false,
-      "response_time": 9.153956413269043
+      "response_time": 2.431520938873291
     },
     "rangeRequestsSupported": true,
     "filter": null,
     "pac": false,
     "reconnectSupported": false,
     "enabled": true,
-    "response_time": 9.153956413269043
+    "response_time": 2.431520938873291
+  },
+  {
+    "proxy": {
+      "address": "70.38.101.182",
+      "port": 40000,
+      "type": "SOCKS5",
+      "username": null,
+      "password": null,
+      "preferNativeImplementation": false,
+      "resolveHostName": false,
+      "connectMethodPreferred": false,
+      "response_time": 8.006454467773438
+    },
+    "rangeRequestsSupported": true,
+    "filter": null,
+    "pac": false,
+    "reconnectSupported": false,
+    "enabled": true,
+    "response_time": 8.006454467773438
   }
 ]
