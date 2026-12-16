@@ -1,54 +1,54 @@
 {
-  "timestamp": "2026-12-16T11:10:29.974652+00:00",
-  "total_collected": 17435,
-  "total_validated": 445,
+  "timestamp": "2026-12-16T21:13:00.079270+00:00",
+  "total_collected": 18854,
+  "total_validated": 1077,
   "by_protocol": {
-    "HTTP": 445,
+    "HTTP": 1077,
     "HTTPS": 0,
     "SOCKS4": 0,
     "SOCKS5": 0
   },
   "validation_stats": {
     "mode": "https",
-    "passed": 445,
-    "tier1_ok": 1118,
-    "tier2_ok": 445,
-    "client_ImportError": 2742,
-    "client_ValueError": 3121,
-    "exc_RemoteProtocolError": 4038,
-    "http_400": 1352,
-    "connect_error": 1100,
-    "tier1_fail": 2154,
-    "http_404": 28,
-    "tier2_ConnectError": 93,
-    "http_503": 105,
-    "connect_timeout": 7200,
-    "tier2_ConnectTimeout": 349,
-    "tier2_RemoteProtocolError": 29,
-    "connect_unsupported": 110,
-    "read_timeout": 903,
-    "http_403": 220,
-    "http_308": 12,
-    "http_407": 95,
-    "tier2_ReadError": 50,
-    "http_301": 56,
-    "http_502": 63,
-    "http_429": 7,
-    "http_409": 50,
+    "passed": 1077,
+    "tier1_ok": 2182,
+    "tier2_ok": 1077,
+    "client_ValueError": 3501,
+    "client_ImportError": 3042,
+    "exc_RemoteProtocolError": 4054,
+    "connect_error": 948,
+    "http_400": 806,
+    "tier1_fail": 1979,
+    "http_502": 37,
+    "tier2_ConnectError": 179,
+    "http_301": 53,
+    "connect_unsupported": 83,
+    "tier2_ReadError": 100,
+    "read_timeout": 898,
+    "connect_timeout": 7202,
+    "http_403": 290,
+    "tier2_ConnectTimeout": 637,
+    "http_404": 32,
+    "http_503": 97,
     "tier2_fail": 19,
-    "http_307": 37,
-    "http_302": 22,
-    "http_401": 4,
-    "tier2_ReadTimeout": 23,
-    "http_501": 18,
+    "http_307": 93,
+    "tier2_RemoteProtocolError": 53,
+    "http_302": 19,
+    "tier2_ReadTimeout": 34,
     "http_500": 19,
+    "http_407": 116,
+    "http_501": 15,
+    "http_308": 10,
+    "http_409": 52,
     "http_504": 9,
-    "reason::connect_timeout": 7200,
-    "reason::client_error": 5863,
-    "reason::tier2_error": 544,
-    "reason::connect_error": 1100,
-    "reason::tier1_fail": 2154,
-    "reason::connect_unsupported": 110,
+    "http_401": 5,
+    "http_429": 9,
+    "reason::client_error": 6543,
+    "reason::tier2_error": 1003,
+    "reason::connect_timeout": 7202,
+    "reason::connect_error": 948,
+    "reason::tier1_fail": 1979,
+    "reason::connect_unsupported": 83,
     "reason::tier2_fail": 19
   },
   "source_health": {
@@ -59,78 +59,78 @@
     },
     "https://raw.githubusercontent.com/proxy-free/free-proxy-list/main/http.txt": {
       "status": "ok",
-      "added": 297,
-      "total_after": 7200
+      "added": 310,
+      "total_after": 7213
     },
     "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/http/data.txt": {
       "status": "ok",
-      "added": 850,
-      "total_after": 8050
+      "added": 1133,
+      "total_after": 8346
     },
     "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt": {
       "status": "ok",
-      "added": 1322,
-      "total_after": 9372
+      "added": 1585,
+      "total_after": 9931
     },
     "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt": {
       "status": "ok",
-      "added": 161,
-      "total_after": 9533
+      "added": 341,
+      "total_after": 10272
     },
     "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/https.txt": {
       "status": "ok",
       "added": 2039,
-      "total_after": 11572
+      "total_after": 12311
     },
     "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/socks4.txt": {
       "status": "ok",
       "added": 1232,
-      "total_after": 12804
+      "total_after": 13543
     },
     "https://raw.githubusercontent.com/proxy-free/free-proxy-list/main/socks4.txt": {
       "status": "ok",
-      "added": 120,
-      "total_after": 12924
+      "added": 129,
+      "total_after": 13672
     },
     "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/socks4/data.txt": {
       "status": "ok",
-      "added": 345,
-      "total_after": 13269
+      "added": 341,
+      "total_after": 14013
     },
     "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt": {
       "status": "ok",
-      "added": 1380,
-      "total_after": 14649
+      "added": 1738,
+      "total_after": 15751
     },
     "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt": {
       "status": "ok",
-      "added": 44,
-      "total_after": 14693
+      "added": 61,
+      "total_after": 15812
     },
     "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/socks5.txt": {
       "status": "ok",
       "added": 719,
-      "total_after": 15412
+      "total_after": 16531
     },
     "https://raw.githubusercontent.com/proxy-free/free-proxy-list/main/socks5.txt": {
       "status": "ok",
-      "added": 557,
-      "total_after": 15969
+      "added": 478,
+      "total_after": 17009
     },
     "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/socks5/data.txt": {
       "status": "ok",
-      "added": 340,
-      "total_after": 16309
+      "added": 331,
+      "total_after": 17340
     },
     "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt": {
       "status": "ok",
-      "added": 1081,
-      "total_after": 17390
+      "added": 1388,
+      "total_after": 18728
     },
     "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt": {
       "status": "ok",
-      "added": 45,
-      "total_after": 17435
+      "added": 126,
+      "total_after": 18854
     }
   }
 }
